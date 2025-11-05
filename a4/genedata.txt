@@ -8,7 +8,6 @@ Homo sapiens (Human)	6.8 kDa mitochondrial proteolipid
 002
 --------------------------------------------------
 Homo sapiens (Human)	Pre-T/NK cell associated protein 6H9A
-
 003
 --------------------------------------------------
 NOT FOUND
